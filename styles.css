@@ -97,12 +97,21 @@ body {
 
 .task-form {
   display: flex;
+  align-items: flex-start;
   gap: 0.5rem;
   margin-bottom: 1.25rem;
 }
 
-.task-form input {
+.task-fields {
+  display: flex;
   flex: 1;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.task-form input,
+.task-form textarea {
+  width: 100%;
   padding: 0.5rem 0.75rem;
   font: inherit;
   color: inherit;
@@ -111,7 +120,13 @@ body {
   border-radius: var(--radius);
 }
 
-.task-form input:focus {
+.task-form textarea {
+  min-height: 5.25rem;
+  resize: vertical;
+}
+
+.task-form input:focus,
+.task-form textarea:focus {
   outline: 2px solid var(--accent);
   outline-offset: -1px;
   border-color: var(--accent);
@@ -155,8 +170,31 @@ body {
 }
 
 .task-title {
+  display: block;
+  font-weight: 600;
+}
+
+.task-content {
   flex: 1;
+  min-width: 0;
   word-break: break-word;
+}
+
+.task-description {
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.task-description a {
+  color: var(--accent);
+}
+
+.task-description code {
+  padding: 0.1rem 0.25rem;
+  color: var(--fg);
+  background: color-mix(in srgb, var(--border) 35%, transparent);
+  border-radius: 4px;
 }
 
 .task-delete {
