@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Archived upstream fork/reference. Do not use this repository for new work.**
+>
+> Upstream: [CodeBountyOrg/taskforge-demo](https://github.com/CodeBountyOrg/taskforge-demo). The maintained `pc-style` delta is **none**; the only new commit is this archive notice.
+> Upstream history and license/provenance notices are preserved. The repository-detected license is [MIT License](LICENSE).
+> Use upstream for current code, releases, issues, and security updates.
+
 # TaskForge
 
 A simple, community-maintained open-source task tracker. Add tasks, check them off, never lose them — everything is stored in your browser.
